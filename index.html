@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type">
+
+<link rel="stylesheet" href="xx.css">
+
+<script>
+function imageZoom(imgID, resultID) {
+  var img, lens, result, cx, cy;
+  img = document.getElementById(imgID);
+  result = document.getElementById(resultID);
+  /*create lens:*/
+  lens = document.createElement("DIV");
+  lens.setAttribute("class", "img-zoom-lens");
+  /*insert lens:*/
+  img.parentElement.insertBefore(lens, img);
+  /*calculate the ratio between result DIV and lens:*/
+  cx = result.offsetWidth / lens.offsetWidth;
+  cy = result.offsetHeight / lens.offsetHeight;
+  /*set background properties for the result DIV:*/
+  result.style.backgroundImage = "url('" + img.src + "')";
+
+  result.style.backgroundSize = (img.width * cx) + "px " + (img.height * cy) + "px";
+  /*execute a function when someone moves the cursor over the image, or the lens:*/
+  lens.addEventListener("mousemove", moveLens);
+  img.addEventListener("mousemove", moveLens);
+  /*and also for touch screens:*/
+  lens.addEventListener("touchmove", moveLens);
+  img.addEventListener("touchmove", moveLens);
+  function moveLens(e) {
+    var pos, x, y;
+    /*prevent any other actions that may occur when moving over the image:*/
+    e.preventDefault();
+    /*get the cursor's x and y positions:*/
+    pos = getCursorPos(e);
+    /*calculate the position of the lens:*/
+    x = pos.x - (lens.offsetWidth / 2);
+    y = pos.y - (lens.offsetHeight / 2);
+    /*prevent the lens from being positioned outside the image:*/
+    if (x > img.width - lens.offsetWidth) {x = img.width - lens.offsetWidth;}
+    if (x < 0) {x = 0;}
+    if (y > img.height - lens.offsetHeight) {y = img.height - lens.offsetHeight;}
+    if (y < 0) {y = 0;}
+    /*set the position of the lens:*/
+    lens.style.left = x + "px";
+    lens.style.top = y + "px";
+    /*display what the lens "sees":*/
+    result.style.backgroundPosition = "-" + (x * cx) + "px -" + (y * cy) + "px";
+  }
+  function getCursorPos(e) {
+    var a, x = 0, y = 0;
+    e = e || window.event;
+    /*get the x and y positions of the image:*/
+    a = img.getBoundingClientRect();
+    /*calculate the cursor's x and y coordinates, relative to the image:*/
+    x = e.pageX - a.left;
+    y = e.pageY - a.top;
+    /*consider any page scrolling:*/
+    x = x - window.pageXOffset;
+    y = y - window.pageYOffset;
+    return {x : x, y : y};
+  }
+}
+</script>
+
+
+
+<script>
+function imageZoom2(imgID2, resultID2) {
+  var img2, lens2, result2, cx2, cy2;
+  img2 = document.getElementById(imgID2);
+  result2 = document.getElementById(resultID2);
+  /*create lens:*/
+  lens2 = document.createElement("DIV");
+  lens2.setAttribute("class", "img-zoom-lens2");
+  /*insert lens:*/
+  img2.parentElement.insertBefore(lens2, img2);
+  /*calculate the ratio between result DIV and lens:*/
+  cx2 = result2.offsetWidth / lens2.offsetWidth;
+  cy2 = result2.offsetHeight / lens2.offsetHeight;
+  /*set background properties for the result DIV:*/
+  result2.style.backgroundImage = "url('" + img2.src + "')";
+
+  result2.style.backgroundSize = (img2.width * cx2) + "px " + (img2.height * cy2) + "px";
+  /*execute a function when someone moves the cursor over the image, or the lens:*/
+  lens2.addEventListener("mousemove", moveLens);
+  img2.addEventListener("mousemove", moveLens);
+  /*and also for touch screens:*/
+  lens2.addEventListener("touchmove", moveLens);
+  img2.addEventListener("touchmove", moveLens);
+  function moveLens2(e) {
+    var2 pos2, x2, y2;
+    /*prevent any other actions that may occur when moving over the image:*/
+    e2.preventDefault();
+    /*get the cursor's x and y positions:*/
+    pos2 = getCursorPos(e2);
+    /*calculate the position of the lens:*/
+    x2 = pos.x2 - (lens2.offsetWidth / 2);
+    y2 = pos.y2 - (lens2.offsetHeight / 2);
+    /*prevent the lens from being positioned outside the image:*/
+    if (x2 > img2.width - lens2.offsetWidth) {x2 = img2.width - lens2.offsetWidth;}
+    if (x2 < 0) {x2 = 0;}
+    if (y2 > img2.height - lens2.offsetHeight) {y2 = img2.height - lens2.offsetHeight;}
+    if (y2 < 0) {y2 = 0;}
+    /*set the position of the lens:*/
+    lens2.style.left = x2 + "px";
+    lens2.style.top = y2 + "px";
+    /*display what the lens "sees":*/
+    result2.style.backgroundPosition = "-" + (x2 * cx2) + "px -" + (y2 * cy2) + "px";
+  }
+  function getCursorPos2(e) {
+    var a2, x2 = 0, y2 = 0;
+    e2 = e2 || window.event;
+    /*get the x and y positions of the image:*/
+    a2 = img2.getBoundingClientRect();
+    /*calculate the cursor's x and y coordinates, relative to the image:*/
+    x2 = e2.pageX2 - a2.left;
+    y2 = e2.pageY2 - a2.top;
+    /*consider any page scrolling:*/
+    x2 = x2 - window.pageX2Offset;
+    y2 = y2 - window.pageY2Offset;
+    return {x2 : x2, y2 : y2};
+  }
+}
+</script>
+
+
+</head>
+
+<style>
+
+div.scrollmenu {
+  background-color: #333;
+  overflow: auto;
+  white-space: nowrap;
+}
+
+div.scrollmenu a {
+  display: inline-block;
+  color: white;
+  text-align: center;
+  padding: 14px;
+  text-decoration: none;
+}
+
+div.scrollmenu a:hover {
+  background-color: #777;
+}
+
+body {
+background-color: powderblue;
+}
+
+#treesforever {
+background-color: #66FF66;
+color: #FF355E;
+text-align: center;
+text-shadow: 1px 1px 2px black, 0 0 25px blue, 0 0 5px darkblue;
+}
+
+
+#shado1 {
+margin: 0px;
+padding: 0px;
+color: white;
+text-shadow: 25px 35px 40px darkgreen, 0 0 80px navy, 0 0 15px black;
+}
+#shado2 {
+margin: 0px;
+padding: 0px;
+color: white;
+text-shadow: 25px 35px 40px darkblue, 0 0 80px navy, 0 0 15px #391285;
+}
+#shado3 {
+margin: 0px;
+padding: 0px;
+color: silver; /*#BDB76B; */
+text-shadow: 25px 35px 40px black, 0 0 80px navy, 0 0 15px #391285;
+}
+
+#lapt1 {
+margin: 0px;
+padding: 0px;
+color: black; /*#BDB76B; */
+/* text-shadow: 1px 1px 40px black, 0 0 1em black, 0 0 0.2em black; 
+text-shadow: 25px 35px 40px black, 0 0 1em navy, 0 0 0.2em #391285; */
+text-shadow: 25px 35px 40px black, 0 0 80px navy, 0 0 15px #391285;
+}
+
+  .lap1Etrees {
+      display: flex;
+      align-items: center;
+      white-space: nowrap;
+flex-wrap: nowrap;
+flex-direction: row;
+  }
+  .lap1Etrees span {
+      margin: 0;
+      padding: 0 5px;
+      font-size: 0.9em;
+  }
+  .lap1Etrees .title {
+      font-size: 1.0em;
+      font-weight: bold;
+  }
+  .lap1Etrees .subtitle {
+      font-size: 0.8em;  }
+
+#treeimages {
+float: top;
+vertical-align: bottom;}
+
+#idback { color:white; }
+
+#lapt1 {
+/* display: flex;
+align-items: left; */
+width: 599px;
+
+background-color: khaki;
+/*border: 2px; 
+
+border-style: dotted dashed solid double;
+border-radius: 10px; */
+}
+
+#mytreeslap1 {
+align-items: right;
+margin=10px:
+}
+
+
+* {box-sizing: border-box;}
+
+.img-zoom-container {
+  position: relative;
+}
+.img-zoom-lens {
+  position: absolute;
+  border: 1px solid #d4d4d4;
+  /*set the size of the lens:*/
+  width: 15px;
+  height: 15px;
+}
+.img-zoom-result {
+  border: 1px solid #d4d4d4;
+  /*set the size of the result div:*/
+  width: 350px;
+  height: 400px;
+}
+.img-zoom-container #imgzooms { width:365px; 
+display: flex;
+      align-items: center;
+      white-space: nowrap;
+flex-wrap: nowrap;
+flex-direction: row;
+}
+
+
+.img-zoom-container2 {
+  position: relative;
+}
+.img-zoom-lens2 {
+  position: absolute;
+  border: 1px solid #d4d4d4;
+  /*set the size of the lens:*/
+  width: 15px;
+  height: 15px;
+}
+.img-zoom-result2 {
+  border: 1px solid #d4d4d4;
+  /*set the size of the result div:*/
+  width: 350px;
+  height: 400px;
+}
+.img-zoom-container2 #imgzooms2 { width:365px; 
+display: flex;
+      align-items: center;
+      white-space: nowrap;
+flex-wrap: nowrap;
+flex-direction: row;
+}
+
+#imgz1 {width: 360px;
+height: 480px;
+border: double;}
+#imgz2 {width: 360px;
+height: 480px;
+border: double;}
+#main {
+width: 500px;
+  display: flex;
+  flex-wrap: nowrap;
+white-space: wrap;
+}
+
+#zooni2img1{
+align-content: top:
+vertical-align: sup;
+float: top:
+align-self: top;
+margin-top: 0px;
+padding-top: 0px;
+}
+
+/** 
+* {
+  box-sizing: border-box;
+} */
+
+.column {
+  float: left;
+  width: 0.7%; }
+.column:hover {
+  float: left;
+width: 20%;
+}
+
+/* Clearfix (clear floats) */
+.row::after {
+margin:0px;
+}
+
+#zooni1img:hover {
+  -webkit-transform: scaleX(-1);
+  transform: scaleX(-1); }
+
+#freiz {
+background-color: black;
+color: #00BFFF;
+}
+#freiz:hover {
+  -webkit-transform: scaleY(-1);
+  transform: scaleY(-1); 
+}
+#freizzz { margin-top: -24px; }
+
+
+#zooni2_5c:hover, #zooni2_5b:hover, #zooni2_5a:hover {
+  animation: shake 0.5s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes shake {
+  0% { transform: translate(1px, 1px) rotate(0deg); }
+  10% { transform: translate(-1px, -2px) rotate(-1deg); }
+  20% { transform: translate(-3px, 0px) rotate(1deg); }
+  30% { transform: translate(3px, 2px) rotate(0deg); }
+  40% { transform: translate(1px, -1px) rotate(1deg); }
+  50% { transform: translate(-1px, 2px) rotate(-1deg); }
+  60% { transform: translate(-3px, 1px) rotate(0deg); }
+  70% { transform: translate(3px, 1px) rotate(-1deg); }
+  80% { transform: translate(-1px, -1px) rotate(1deg); }
+  90% { transform: translate(1px, 2px) rotate(0deg); }
+  100% { transform: translate(1px, -2px) rotate(-1deg); }
+}
+
+
+</style>
+
+<body id="idetree">
+
+<h2> Microsoft has retired Etree since 4.7.2025</h2>
+
+<!-- <h1 id="treesforever"> <marquee direction="up" scrollamount="2" scrolldelay="10" behavior="slide" loop="4"> Meine 151 Bäumchen aus Microsoft-E-tree von 2023 bis zum 4.7.2025 == ca. 151qm² zusätzlicher Wald</marquee> </h1> -->
+<h1 id="treesforever"> Meine 151 Bäumchen aus Microsoft-E-tree von 2023 bis zum 4.7.2025 == ca. 151qm² zusätzlicher Wald </h1>
+
+<div class="scrollmenu">
+  <a href="#Etreelap2">E-tree-Bäume von Laptop 2</a>
+  <a href="#Etreelap3">E-tree-Bäume von Laptop 3</a>
+  <a href="#Etreelap4">E-tree-Bäume von Laptop 4</a>
+  <a href="#Etreelap1">E-tree-Bäume von Laptop 1</a>
+</div>
+
+<br>
+
+<div id="allshado">
+
+<!-- <div id="shado1"> <h2 id="treelaptops1" id="#Etreelap2"><marquee direction="down" height="50" width="515"> 50 E-tree-Bäume von Laptop 2! </marquee> </h2> </div> -->
+<div id="shado1"> <h2 id="treelaptops1" id="#Etreelap2"> 50 E-tree-Bäume von Laptop 2! </h2> </div>
+<!-- <div id="shado2"> <h2 id="treelaptops2" id="#Etreelap3"><marquee direction="down" height="50" width="515"> 47 E-tree-Bäume von Laptop 3! </marquee> </h2> </div>-->
+<div id="shado2"> <h2 id="treelaptops2" id="#Etreelap3">47 E-tree-Bäume von Laptop 3!</h2> </div>
+
+<!--<div id="shado3"> <h2 id="treelaptops3" id="#Etreelap4"><marquee direction="down" height="50" width="515">7(+1=8) E-tree-Bäume von Laptop 4! </marquee> </h2> </div>-->
+<div id="shado3"> <h2 id="treelaptops3" id="#Etreelap4">7(+1=8) E-tree-Bäume von Laptop 4!</h2> </div>
+
+
+ <div id="lapt1" class="lap1Etrees">
+
+<!--      <span class="title">46 E-tree-Bäume von Laptop 1:</span><span class="subtitle">(Laptop 1 was out of order for E-tree since 2024/2025)</span> -->
+
+<!-- <marquee direction="down" height="50" width="615"> <span class="title"> 46 E-tree-Bäume von Laptop 1:</span><span class="subtitle">(Laptop 1 was out of order for E-tree since 2024/2025)</span> </marquee>-->
+<span class="title"> 46 E-tree-Bäume von Laptop 1:</span><span class="subtitle">(Laptop 1 was out of order for E-tree since 2024/2025)</span> 
+
+<img id="imgtree1" src="mytreeforHP.jpg" alt="" style="width:5%;height:3%;"> 
+<img id="imgtree2" src="45.9forHP.jpg" alt="" style="width:5%;height:3%;align:right;">
+
+</div>
+
+</div>
+
+<br> 
+
+<div id="main">
+
+<div class="img-zoom-container">
+<div id="imgzooms">
+
+<div id="imgz1">
+  <img id="myimage" src="mytreeforHP.jpg" width="50" height="70">
+  <div id="myresult" class="img-zoom-result"></div>
+</div>
+
+</div>
+</div>
+
+<div class="img-zoom-container2">
+<div id="imgzooms2">
+
+<div id="imgz2">
+  <img id="myimage2" src="45.9forHP.jpg" width="50" height="70">
+  <div  id="myresult2" class="img-zoom-result2"></div>
+</div>
+
+</div>
+</div>
+
+</div>
+
+<script>
+// Initiate zoom effect:
+imageZoom("myimage", "myresult");
+imageZoom("myimage2", "myresult2");
+
+</script>
+
+<br>
+
+<h3> <a id="idback" href="HP.html">Zurück</a> </h3>
+<br>
+
+<h1 id="freiz"> Mehr von dem, mit was ich mich in meiner Freizeit beschäftigt habe: </h1>
+<h4 id="freizzz">stand vom 7.2025: mittlerweile dies mehr sind, insbesondere mehr von TESS</h4>
+
+<div id="zooni1">
+  <img id="zooni1img" src="zooni1.jpg" width="800" height=auto>
+  <img id="zooni1img" src="zooni2.jpg" width="800" height=auto>
+  <img id="zooni1img" src="zooni3.jpg" width="800" height=auto>
+ <img id="zooni1img" src="zooni4.jpg" width="800" height=auto>
+</div>
+<h3 id="freiz">Und weniges Weiteres aus dem vielen Mehr mit weniger Contributions von mir: </h3>
+<!-- 
+<div id="zooni2"> 
+<div id="zooni2_5c"> <img src="zooni5c.jpg" style="width:200px"> </div> 
+<div id="zooni2_5b"> <img src="zooni5b.jpg" style="width:200px"> </div>
+<div id="zooni2_5a"> <img src="zooni5a.jpg" style="width:200px"> </div>
+ </div> 
+<br> -->
+
+<div class="row">
+  <div class="column">
+    <img id="zooni2_5c" src="zooni5c.jpg" style="width:200px">
+  </div>
+  <div class="column">
+    <img id="zooni2_5b" src="zooni5b.jpg" style="width:200px">
+  </div>
+  <div class="column">
+    <img id="zooni2_5a" src="zooni5a.jpg" style="width:200px">
+  </div>
+</div>
+
+<br><br><br><br>
+<h3> <a id="idback" href="HP.html">Zurück</a> </h3>
+
+
+
+</body>
+</html>

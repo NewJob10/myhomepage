@@ -1,0 +1,101 @@
+
+body {
+  font-family: Tahoma;
+text-align: center;
+background-color: Wheat;
+}
+
+
+#idh1_1 {
+color: black;  
+font-size: 70px;
+font-family: courier;
+  text-decoration-line: overline;
+  text-decoration-color: Royalblue;  
+  text-decoration-style: wavy;  
+}
+
+#idh1_1:hover {
+text-decoration-line: underline;
+color: navy;  
+font-size: 50px;
+font-family: courier;
+text-decoration-style: double;
+}
+
+
+#idh2_1 {
+color:cornflowerblue;
+} 
+
+
+#idlink1 {
+text-decoration: none; 
+color:SpringGreen;
+}
+
+#idlink1:hover {
+font-size: 50px;
+font-family: Impact;
+color:Lime;
+  text-decoration-line: underline;
+  text-decoration-color: Royalblue;  
+  text-decoration-style: dotted;  
+}
+
+
+#idskript0 {
+font-family: monospace;
+  text-decoration-line: none;
+} 
+
+#idskript1 {
+font-family: arial black;
+  text-decoration-line: none;
+}
+
+
+#idskript0:hover {
+font-family: monospace;
+  text-decoration-line: underline;
+} 
+
+#idskript1:hover {
+font-family: arial black;
+  text-decoration-line: underline;
+    text-decoration-style:double;  
+}
+
+
+#idmail1{
+font-family: ;
+color: forestgreen;
+background-color:darkkhaki;
+}
+
+#idmail1:hover {
+font-size: 60px;
+font-family: Impact;
+color: black;
+background-color:lime;
+}
+
+
+#idmail2 {
+font-size: 17px;
+font-family: courier;
+color: black;
+text-decoration: none; 
+}
+
+#idmail2:hover {
+font-size: 40px;
+font-family: Impact;
+color: black;
+  text-decoration-line: underline;
+text-decoration-style: dotted; 
+background-color:lime;
+}
+
+{}{}{}{}
+

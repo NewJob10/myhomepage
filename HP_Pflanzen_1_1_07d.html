@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type">
+
+<style>
+
+  body {
+        background-color: #0048BA;
+        /** overflow-x: auto; Ermöglicht horizontales Scrollen */
+    }
+
+    table {
+        width: 3000px; /* Setzt die Breite der Tabelle auf einen sehr großen Wert */
+        border-collapse: collapse;
+    }
+
+
+
+
+    .x-scroller1 {
+       display: flex;
+        flex-wrap: nowrap; 
+        width: 3000px;    
+        overflow-x: auto;
+    scrollbar-color: #66FF66 gold;
+    }
+
+/* For WebKit-based browsers (e.g., Chrome, Safari) */
+div.x-scroller1::-webkit-scrollbar {
+    height: 12px; /* Set scrollbar height for horizontal scrollbar */
+}
+
+div.x-scroller1::-webkit-scrollbar-track {
+    background: navy;
+}
+
+div.x-scroller1::-webkit-scrollbar-thumb {
+    background-color: #CCFF00;
+    border-radius: 10px;
+    border: 2px solid navy;
+}
+
+
+
+
+
+
+
+
+
+
+    .x2-scroller2 {
+       display: inline-block flex;
+        flex-wrap: wrap; */
+        width: 3000px;    
+        overflow-x: auto;
+    scrollbar-color: navy lime; 
+/** scrollbar-color: #66FF66 gold; */
+    }
+
+
+/* For WebKit-based browsers (e.g., Chrome, Safari) */
+div.x-scroller::-webkit-scrollbar {
+    height: 10px; /* Set scrollbar height for horizontal scrollbar */
+}
+
+div.x2-scroller2::-webkit-scrollbar-track {
+    background: lightblue;
+}
+
+div.x2-scroller2::-webkit-scrollbar-thumb {
+    background-color: yellow;
+    border-radius: 10px;
+    border: 2px solid lightblue;
+}
+
+
+
+
+
+
+
+img {
+    height: auto; /* Set image height */
+    width: auto;
+
+/**  }
+img {
+  height: 320px; /* Set image height */
+width: 300px; */
+
+  margin:0px; /* Optional: Abstand zwischen den Bildern */
+    display: inline-block; /* Ensure images are in a row */
+/* clip-path: ellipse(25% 40% at 50% 50%); */
+clip-path: circle(30%);
+}
+
+
+
+
+
+
+#imagtab {
+    margin: 0px; /*
+width: 2137px; */
+height: auto; 
+width: auto;
+/** height: 320px; */
+padding: 0px;
+    border: 2px solid;
+    border-collapse: collapse;
+    border-color: white;
+}
+
+#imgstyle td {
+    color: black; /* #9DE093; */
+    padding-left: 0px;
+padding-bottom: 0px;   
+padding-top: 0px;   
+  border: 2px solid;
+ background-color: black;
+border-color: white;
+}
+
+#imag00 { 
+margin: 0px;
+width: auto;
+height: 320px;
+padding: 0px;
+ }
+
+
+
+#imgbig1:hover { height: 80%; width: 80%; clip-path: none;
+ shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+#imgbig2:hover { height: 80%; width: 80%; clip-path: none;
+ shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+#imgbig3:hover { height: 80%; width: 80%; clip-path: none;
+ shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+#imgbig4:hover { height: 80%; width: 80%; clip-path: none;
+ shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+#imgbig5:hover { height: 80%; width: 80%; clip-path: none;
+ shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+#imgbig6:hover { height: 80%; width: 80%; clip-path: none;
+ shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+
+
+
+#erklärungstab {
+    margin: 0px;
+width: 1937px;
+height: auto;
+padding: 0px;
+    border: 2px solid;
+    border-collapse: collapse;
+    border-color: white;
+}
+
+#beschrstyle td {
+    color: black; /* #9DE093; */
+    padding-left: 20px;
+padding-bottom: 0px;   
+padding-top: 0px;   
+  border: 2px solid;
+ background-color: black;
+border-color: white;
+}
+
+#besch00 { 
+margin: 0px;
+width: 300px;
+height: auto;
+padding: 0px;
+ }
+
+/** tr:hover { background-color: gray; } #D6EEEE; } */
+
+#spanner1:hover { color: #5E8C31; }
+#spanner2:hover { color: #FF6037; }
+#spanner3:hover { color: #DA2647; }
+#spanner4:hover { color: #FF6D3A; }
+#spanner5:hover { color: #63B76C; }
+#spanner6:hover { color: #50BFE6; }
+
+
+
+
+#container, #pinkDiv, #yellowDiv {
+  margin: 0px;
+  padding: 0px;
+  border: solid black 1px;
+  overflow: auto;
+overflow-y: hidden; 
+}
+
+#container {
+  background-color: #FF9933;
+  height: 645px;
+width: auto;
+}
+
+#container p {
+  width: 200%;
+}
+
+#pinkDiv, #yellowDiv {
+  height: 400px;
+  width: 100%;
+  overscroll-behavior-x: contain;
+}
+
+#pinkDiv {
+  background-color: #0048BA; }
+
+#yellowDiv {
+  background-color: #0048BA;
+  overscroll-behavior-x: contain;
+height: auto;
+  width: 100%;
+}
+
+</style>
+
+<script> 
+
+function forallothers() {
+    var x = document.querySelectorAll("#imgbig1");
+    x.forEach(function(element) {
+        element.addEventListener("click", function() {
+            element.innerHTML = '<a href="BP2024ascianimal1.html"><img src="BP2024/b1_.jpg"></a>';
+        });
+    });
+}
+
+</script>
+
+</head>
+
+<body>
+
+<h1> Under Construction </h1>
+
+<div id="container">
+
+    <div id="pinkDiv">
+
+<div class="x-scroller1" style="overflow-x:scroll;">
+<table id="imagtab">
+    <tr id="imgstyle"> 
+        <td id="imag00"><a href="BP2024ascianimal1.html"><img id="imgbig1" style="width:<=479px;height:<=320px;" src="BP2024/b1_.jpg" alt=""></a></td> 
+
+        <td id="imag00"><a href="BP2024ascianimal2.html"><img id="imgbig2" style="width:<=479px;height:<=320px;" src="BP2024/b2.2_.jpg" alt=""></a></td> 
+
+        <td id="imag00"><a href="BP2024ascianimal3.html"><img id="imgbig3" style="width:<=479px;height:<=320px;" src="BP2024/b3_.jpg" alt=""></a></td> 
+
+        <td id="imag00"><a href="BP2024ascianimal4.html"><img id="imgbig4" style="width:<=479px;height:<=320px;" src="BP2024/b4_.jpg" alt=""></a></td> 
+
+        <td id="imag00"><a href="BP2024ascianimal5.html"><img id="imgbig5" style="width:<=479px;height:<=320px;" src="BP2024/b5_.jpg" alt=""></a></td> 
+
+        <td id="imag00"><a href="BP2024ascianimal6.html"><img id="imgbig6" style="width:<=479px;height:<=320px;" src="BP2024/b7_.jpg" alt=""></a></td> 
+    </tr>
+</table>
+</div>
+
+</div>
+
+    <div id="yellowDiv">
+
+<div class="x2-scroller2" style="overflow-x:scroll;">
+<table id="erklärungstab">
+    <tr id="beschrstyle">
+        <td id="besch00" id="besch1"><span id="spanner1">
+            <h4>Die erste eigene selbstgezogene (noch-Mini-)Paprika California Wonder.</h4>
+            <h5>Diese Pflanzen danach erstaunlich ertragreich wurden.</h5>
+        </span></td> 
+        <td id="besch00" id="besch2"><span id="spanner2">
+            <h4>Die Kapuzinerkressepflanzen Whirlybird</h4>
+            <h5>alles zugewuchert und anderen Pflanzen das Licht und die Nährstoffe weggenommen hatten.</h5>
+            <h5>Aber dafür im Salat immer sehr lecker waren.</h5>
+        </span></td> 
+        <td id="besch00" id="besch3"><span id="spanner3">
+            <h4>Im Vordergrund ein Himbeerstrauch Autumn Chief.</h4>
+            <h5>Diesen ich als fast vertrocknetes Pflänzchen in einem Discounter erworben habe, und sich offenbar gut erholt hat. Dahinter ein Heidelbeerstrauch Brigitta.</h5>
+        </span></td> 
+        <td id="besch00"><span id="spanner4"><h4> Meine erste selbstgezogene Chili Long Slim. </h4> </h5> mehrere dieser Pflanzen uns noch bis zum Spätherbst hinein mit vielen leckeren Chilis versorgt haben.</h5> <h5> Ob die und die Paprikapflanzen es allerdings bei uns durch den Winter schaffen, vermutlich in den Sternen steht. </h5> </span></td>  
+        <td id="besch00"><span id="spanner5"><h4> In den grünen Pflanzkästen auch Paprika- und Chilipflanzen sind. </h4> </h5> Und in den Hängetöpfchen allerlei wie Petersilie, Grünkohl, Rauke, etc..</h5> </span></td> 
+        <td id="besch00"><span id="spanner6"><h4> Die erste Brokkoli-Ernte in diesem Jahr. </h4> </h5> Brokkoli und Grün-(und später auch lila Blumenkohl und Palm-)Kohl erstaunlich gut wächst.</h5> </span></td> 
+    </tr>
+</table>
+</div>
+
+
+</div>
+
+</body>
+</html>

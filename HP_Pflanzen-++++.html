@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type">
+
+<link rel="stylesheet" href="xx.css">
+
+<script>
+function forallothers() {
+    var x = document.querySelectorAll("#idall");
+    x.forEach(function(element) {
+        element.addEventListener("click", function() {
+            element.innerHTML = '<img src="smiley.gif" alt="Smiley face" style="float:center;width:500px;height:500px;">';
+        });
+    });
+}
+</script>
+
+</head>
+
+<style>
+
+div.scrollmenu {
+  background-color: #333;
+  overflow: auto;
+  white-space: nowrap;
+}
+
+div.scrollmenu a {
+  display: inline-block;
+  color: white;
+  text-align: center;
+  padding: 14px;
+  text-decoration: none;
+}
+
+div.scrollmenu a:hover {
+  background-color: #777;
+}
+
+#idetree {
+color:darkseagreen;
+ text-decoration: underline;
+ text-decoration-style: wavy;
+}
+
+#idLB {
+color:darkkhaki;
+ text-decoration: underline;
+ text-decoration-style: wavy;
+}
+
+
+</style>
+
+<body id="idall2">
+
+<br><br>
+<br><br>
+
+<h4> <a id="idetree" href="HPetree.html">Zu meinen E-tree-Bäumen</a> </h4>
+<h4> <a id="idLB" href="HPlightbox.html">Zu einer anderen Darstellung der Balkonpflanzen</a> </h4>
+
+<br><br>
+<br><br>
+
+<div class="scrollmenu">
+  <a href="#BP_2024">Balkonpflanzen im Jahr 2024</a>
+  <a href="#BP_2025">Balkonpflanzen im Jahr 2025</a>
+</div>
+
+
+<br><br>
+
+
+<h1 id="BP_2024"> Meine Balkonpflanzen im Juni 2024</h1>
+
+<iframe height="242" width=100% src="HP_Pflanzen_1_1.html">
+</iframe>
+
+<br><br>
+
+<h1 id="BP_2025"> Meine Balkonpflanzen im Januar 2025</h1>
+
+<iframe style="background-color: darklime;" height="242" width=100% src="HP_Pflanzen_2_1.html" title="Meine Balkonpflanzen im Januar 2025">
+</iframe>
+
+<br><br>
+<br><br>
+
+
+<h1> <a id="idback" href="HP.html">Zurück</a> </h1>
+
+</body>
+</html>

@@ -1,0 +1,241 @@
+body {
+    background-color: lightblue;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.bodyFull {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.flexImg {
+    display: flex;
+    height: 100%;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+img {
+width: 30px;
+margin: 5px;
+}
+
+.imgFull {
+    width: 90%;
+    margin: 0;
+    border: 2px solid whitesmoke;
+}
+
+.leiste {
+    position: absolute; 
+    left:0; right:0;
+    top:0;
+z-index:10;
+padding: 10px;
+font-size: 2em;
+color: forestgreen;
+display: flex; /** später none --- inline-flexbox, */
+justify-content: left;
+align-items: center;
+}
+
+.leisteFull {
+ display: flex;   
+}
+
+.vor, .zurück {
+    width: 20%;
+    cursor: pointer;
+    text-align: left;
+}
+
+.close {
+    cursor: pointer;
+    width: 60%;
+    text-align: right;
+}
+
+.lightbox {
+    position: absolute; 
+    left:0; right:0;
+    top:0;
+    background-color: rgba(0, 0,0, 0.8);
+    display: flex;
+justify-content: center;
+align-items: center;
+transition: 2s;
+}
+
+.spalte1 {
+    background-image: url("sehr schön2.jpg");
+}
+.spalte2 {
+    background-image: url("sehr schön2.jpg");
+}
+.spalte3 {
+    background-image: url("sehr schön2.jpg");
+}
+.spalte4 {
+    background-image: url("sehr schön2.jpg");
+}
+.spalte5 {
+    background-image: url("sehr schön2.jpg");
+}
+
+[class^="spalte"] {
+    width: 8%;
+    margin:0 5px;
+    border-radius: 20%;
+    transition: 2s;
+    display: flex;
+    flex-direction: column;
+}
+
+.open {
+    width: 55%;
+}
+
+h4 {
+    height: 100px;
+    color: darkblue;
+    letter-spacing: 0px;
+    transition: 2s;
+    display: flex;
+    justify-content: center;
+align-items: center;
+font-size: 10px;
+}
+
+.openH4{
+    font-size: 1.5em;
+}
+
+.flexHeart {
+height: 80px;
+    display: flex;
+    justify-content: center;
+align-items: center;
+}
+
+.heart {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+align-items: center;
+color: blanchedalmond;
+}
+
+.heart i{
+    font-size: 1.5em;
+}  
+
+.colorHeart {
+color:lawngreen;
+}
+
+@media(max-width: 100%{
+    .flexImg {flex-direction: column;
+    height: auto;
+}
+[class^="spalte"] {
+    height: 100%;
+    width: 100%;
+    margin:0 5px;
+    border-radius: 20%;
+    transition: 2s;
+    display: flex;
+    flex-direction: column;
+}
+}
+
+.lightboxFull{
+    position: absolute;
+    top: 0;
+    bottom:0;
+    left:0;
+    right:0;
+    background: rgba(0, 0,0, 0.8);
+display: flex;
+justify-content: center;
+align-items: center;
+transition: 2.5s;
+}
+
+
+
+/**
+.flex-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+}
+
+.ex-item {
+    flex: 1 1 200px;
+    margin: 10px;
+    text-align: center;
+}
+
+art {
+    font-size: 5em;
+    color: blue;
+    @media (max-width: 100px) {
+        .flex-item {
+            flex: 1 1 100%;
+        }
+    }
+}
+**/
+
+
+
+/** ist zur Lightbox leider unvollständig, da Teile des Videeos nicht aufgezeichnet wurden 
+
+.bodyfull {
+    width: 100px;
+    height: 100px;
+    overflow: hidden;
+}
+
+.flexImg {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+img {
+    width: 30%
+margin:5px;
+}
+
+.imgFull {
+    width: 90%;
+    margin: 0px;
+    border: 2px solid whitesmoke;
+}
+
+*/
+
+
+/**
+<!--
+td {
+    border: 10px solid blue;
+    padding: 20px;
+}
+
+div {
+width: 80px;
+height: 80px;
+display: flex;
+align-items: center;
+justify-content: center;
+border: 10px solid darkslateblue;
+margin: 5px;
+} --> */

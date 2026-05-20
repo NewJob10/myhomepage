@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type">
+
+<link rel="stylesheet" href="HP.css">
+
+
+<script>
+function forallothers0() {
+    var x = document.querySelectorAll("#idall");
+    x.forEach(function(element) {
+        element.addEventListener("click", function() {
+
+setTimeout(function(){ div.style.display = "none"; }, 600);
+
+            element.innerHTML = '<img src="smiley.gif" alt="Smiley face" style="float:center;width:500px;height:500px;">';
+        });
+    });
+}
+
+function forallothers() {
+    var x = document.querySelectorAll("#idall");
+    x.forEach(function(element) {
+        element.addEventListener("click", function() {
+            element.innerHTML = '<a href="HP0.html"><img src="smiley.gif" alt="" style="float:center;width:500px;height:500px;"></a>';
+        });
+    });
+}
+
+
+</script>
+
+</head>
+
+<!-- https://www.w3schools.com/colors/colors_names.asp 
+https://www.w3schools.com/colors/colors_crayola.asp
+
+https://www.w3schools.com/cssref/playdemo.php?filename=playcss_font-family
+
+https://www.w3schools.com/cssref/index.php
+
+https://www.w3schools.com/tags/ref_eventattributes.asp
+-->
+
+<style>
+
+img {
+  -webkit-box-reflect: below;
+}
+
+
+#rotatesmile:hover {
+  width: 200%px;
+  height: 200%px;
+  transform: rotate(180deg);
+  /* transition: width 2s, height 2s, transform 2s; */
+}
+
+</style>
+
+
+<body id="idall">
+
+<div>
+
+<b> <h1 id="idh1_1">Für Mütterchen und Väterchen</h1> </b>
+
+<h2 id="idh2_1">von Maria</h2>
+
+<br><br>
+
+<h1> <a id="idlink1" href="HPRuH.html">Nur für Rudolf und Herta !</a> </h1>
+
+<br>
+
+<h5 id="idskript0" onclick="this.innerHTML=' '">For all others !</h5>
+
+<h5 id="idskript1" onclick="forallothers(this);">For more others !</h5>
+
+</div>
+
+<br><br>
+
+<button id="idmail1" onclick="mailto:wir--sind@die-optimisten.de">Send email an: wir--sind@die-optimisten.net</button>
+
+<br>
+
+<a id="idmail2" href="mailto:wir--sind@die-optimisten.net">Senden Sie bitte Infos zum Rudolf an: wir--sind@die-optimisten.net</a>
+
+<br> <br>
+
+<!--
+<a href="HP_Pflanzen_1.html"><img src="smiley.gif" alt="" style="width:42px;height:42px;"></a>
+-->
+
+<div>
+<a href="HP0.html"><img id="rotatesmile" src="smiley.gif" alt="" style="width:42px;height:42px;"></a>
+</div> 
+<br> <br><br> <br><br> <br>
+</body>
+</html>

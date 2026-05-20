@@ -1,0 +1,97 @@
+<!-- https://www.asciiart.eu/animals/dogs
+https://www.w3schools.com/cssref/tryit.php?filename=trycss3_transition-delay
+https://www.w3schools.com/jsref/tryit.asp?filename=tryjsref_event_createevent -->
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type">
+
+<style>
+
+body { background: black; color: white; }
+
+*:hover #myDIV {
+  transition-duration: 3s;
+  transition-delay: 3s;
+  background: blue;
+color: white;
+}
+
+/** #myDIV {
+padding:10px;
+background:darkgreen; 
+width:720px; 
+height:500px;
+}
+
+#myDIV {
+width: 100px;
+height: 1000px;
+transition-duration: 3s;
+color: white;
+background-color: darkgreen;
+bgChange();
+} 
+
+#myDIV.hover {
+  transition-duration: 2.5s;
+  transition-delay: 2s;
+  background: blue;
+} */
+
+
+ #myDiv {
+    padding: 10px;
+    background: black; 
+    width: 720px; 
+    height: 500px;
+    transition: background 3s 3s; /* Adds transition effect */
+  }
+  #myDiv:hover {
+    background: blue; /* Changes background on hover */
+  }
+
+</style>
+
+<script>
+
+/** function bgChange() {
+document.getElementById("myDIV").textContent ='<h3> <a onmouseover="this.innerHTML=' '" style="color:white" href='MyApps.html'>Nur für Freunde</a> </h3> '; */
+document.getElementById("myDIV").innerHTML = "<h3> <a href='MyApps.html'>Nur für Freunde</a> </h3>";
+}
+function bgChange2() {
+document.getElementById("myDIV").textContent =' ';
+} */
+
+function myFunction(event) {
+  const ev = document.createEvent("MouseEvent");
+  ev.initMouseEvent("mouseover", true, true, window, 0, 0, 0, 0, 0, false, false, false, false, 0, null);
+  document.getElementById("myDiv").dispatchEvent(ev);
+}
+
+</script>
+
+</head>
+
+<html>
+<body>
+
+<script>
+
+window.alert("   ,-.___,-.   \n" +
+             "  \_/_ _\_/   \n" +
+             "   )O_O(     \n" +
+             "    { (_) }    \n" + 
+             "    `-^-'     ");
+</script>
+
+<div id="myDiv" style="width:720px; height:500px;"
+<h3 onmouseover="this.innerHTML=' '"> <a style="color:white" href='MyApps.html'>Nur für Freunde und Kollegen</a> </h3> 
+</div>
+
+</p>
+
+</body>
+</html> 
+

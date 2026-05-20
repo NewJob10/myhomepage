@@ -1,0 +1,93 @@
+
+body {
+  font-family: verdana;
+text-align: center;
+background-color: Wheat;
+}
+
+#idindexlink {
+color: darkseagreen;  
+  text-decoration-line: underline;
+  text-decoration-color: marroon;  
+  text-decoration-style: wavy;  
+} 
+
+a.idmail {
+color: LimeGreen;
+text-decoration: none;
+}
+
+::selection {
+  color: beige;
+  background: darkkhaki;
+}
+
+#idh1.highlight:hover {
+text-decoration: none;
+color: RoyalBlue;  
+font-size: 50px;
+font-family: courier;
+text-decoration-style: none;
+} 
+
+#idindexlink.RuHclass:hover {
+color: LawnGreen;  
+font-size: 50px;
+text-decoration: none;
+}
+} 
+
+h2.h2class {
+border: 12px solid; 
+border-color: cornflowerblue middleseagreen lime blanchedalmond;
+border-top-style: groove;
+  border-right-style: dashed;
+  border-bottom-style: ridge;
+  border-left-style: dotted;
+border-radius: 50%;
+padding-top: 30px;
+  padding-bottom: 18px;
+  margin-right: 350px;
+  margin-left: 350px;
+ outline: solid 15px lime;
+outline-offset: 1.9px;
+}
+
+/**
+p {
+  display: none;
+  background-color: white;
+  padding: 20px;
+}
+
+div:hover p {
+  display: block;
+} */
+
+button {
+color: forestgreen;
+}
+
+button:link, button:visited {
+  background-color: #f44336;
+  color: white;
+  padding: 15px 25px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+
+button:hover, button:active {
+  background-color: darkkhaki;
+font-size:30px;
+}
+
+#idmail {
+color:darkkhaki;
+text-decoration: none;
+}
+
+#idmail.highlight:hover {
+font-size: 30px;
+color:forestgreen;
+}

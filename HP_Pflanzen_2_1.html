@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type">
+
+<style>
+
+
+img {
+  height: 220px; /* Set image height */
+width: auto;
+  margin-right:10px; /* Optional: Abstand zwischen den Bildern */
+}
+
+.x-scroller {
+display: flex;
+  flex-wrap: nowrap;
+        height: 220px;
+width: auto;    
+overflow-x: scroll;
+    overflow-y: hidden; /* Hide vertical scrollbar in div */
+    scrollbar-color: lime powderblue; /* Custom scrollbar colors */ 
+}
+
+/* For WebKit-based browsers (e.g., Chrome, Safari) */
+div.x-scroller::-webkit-scrollbar {
+    height: 10px; /* Set scrollbar height for horizontal scrollbar */
+}
+
+div.x-scroller::-webkit-scrollbar-track {
+    background: lightblue;
+}
+
+div.x-scroller::-webkit-scrollbar-thumb {
+    background-color: yellow;
+    border-radius: 10px;
+    border: 2px solid lightblue;
+}
+
+img {
+    height: 220px; /* Set image height */
+    display: inline-block; /* Ensure images are in a row */
+clip-path: ellipse(50% 50% at 50% 50%);
+}
+
+
+#imgbig:hover {
+height: 150%;
+width: 150%;
+}
+
+img.imgbig {
+  transition: 0.3s;
+}
+
+.imgbig:hover {
+  shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+</style>
+
+<script> 
+function imgzoom() {
+    document.querySelectorAll("#x-scroller");
+    forEach(function(element) {
+        element.addEventListener("click", function() {
+            element.innerHTML = '<img src="sehr schön2.jpg" style="float:center;width:500px;height:500px;">';
+        });
+    });
+}
+ </script>
+
+</head>
+
+<body>
+
+<div class="x-scroller">
+
+<img onclick="imgzoom(this);" id="imgbig" src="sehr schön2.jpg" alt="">
+<img id="imgbig" src="sehr schön2.jpg" alt="">
+<img id="imgbig" src="sehr schön2.jpg" alt="">
+<img id="imgbig" src="sehr schön2.jpg" alt="">
+<img id="imgbig" src="sehr schön2.jpg" alt="">
+<img id="imgbig" src="sehr schön2.jpg" alt="">
+
+</div>
+
+</body>
+</html>
+
+
+
+
+
+<!--
+
+
+Ich weiß nicht (genau), unter welchem Stichpunkt ich in der HTML-/javascript-Referenz suchen soll:
+
+folgendes funktioniert zwar:
+
+#imgbig:hover {
+height: 150%;
+width: 150%;
+}
+</style>
+
+Aber ich möchte, dass das Foto-Image nicht nur in der Flexbox vergrößert dargestellt wird, sondern aus dieser vergrößert herausspringt, und nach einem Hover wieder hinein-/zurück-springt.
+
+dies wie in/zu, was leider nicht funktioniert:
+
+<script> 
+function imgzoom() {
+    document.querySelectorAll("#x-scroller");
+    forEach(function(element) {
+        element.addEventListener("click", function() {
+            element.innerHTML = '<img src="sehr schön2.jpg" style="float:center;width:500px;height:500px;">';
+        });
+    });
+}
+ </script>
+</head>
+
+und dies in folgendem Skript-Teil:
+
+<body>
+<div class="x-scroller">
+<img onclick="imgzoom(this);" src="sehr schön2.jpg" alt="">
+<img id="imgbig" src="sehr schön2.jpg" alt="">
+<img src="sehr schön2.jpg" alt="">
+<img src="sehr schön2.jpg" alt="">
+<img src="sehr schön2.jpg" alt="">
+<img src="sehr schön2.jpg" alt="">
+</div>
+
+
+
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type">
+
+<style>
+.container {
+  display: flex;
+  flex-wrap: nowrap; /* Optional: Verhindert Umbruch */
+}
+
+img {
+  height: 220px; /* Set image height */
+  margin-right: 20px; /* Optional: Abstand zwischen den Bildern */
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+  <img src="sehr schön2.jpg" alt="">
+  <img src="sehr schön2.jpg" alt="">
+  <img src="sehr schön2.jpg" alt="">
+  <img src="sehr schön2.jpg" alt="">
+  <img src="sehr schön2.jpg" alt="">
+  <img src="sehr schön2.jpg" alt="">
+</div>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type">
+
+<style>
+.container {
+  white-space: nowrap; /* Verhindert Umbruch */
+}
+
+img {
+  display: inline-block; /* Anzeige als Inline-Block */
+  height: 220px; /* Bildhöhe festlegen */
+  margin-right: 10px; /* Optional: Abstand zwischen den Bildern */
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+  <img src="sehr schön2.jpg" alt="">
+  <img src="sehr schön2.jpg" alt="">
+  <img src="sehr schön2.jpg" alt="">
+  <img src="sehr schön2.jpg" alt="">
+  <img src="sehr schön2.jpg" alt="">
+  <img src="sehr schön2.jpg" alt="">
+</div>
+
+</body>
+</html>
+
+
+-->
